@@ -1,6 +1,6 @@
 ﻿/* TIGA service worker v3 (app-pwa v07) â€” caches the app shell so it opens offline.
    Never touches cross-origin requests (Telegram API goes straight to the network). */
-const CACHE = 'tiga-v3-0';
+const CACHE = 'tiga-v3-1';
 const ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
 self.addEventListener('install', e => {

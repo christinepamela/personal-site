@@ -25,6 +25,14 @@ manifest, service worker and brand icons.
 Everything from v06 is kept: live BLE, USB serial, CSV import, the 36 checks, SOS
 hold + Telegram, reports (CSV, share, email, print), themes, profile, notes, demo mode.
 
+## Type update (21 Dec 2026)
+
+Typography reset to the earlier (v01-v04) system stack and a 400/500/600 weight scale:
+no 650/700 anywhere (on Windows Segoe UI, 650 rendered as full bold). Page titles are
+1.6 rem at 600; labels, tabs, chips and list titles are medium (500); only headings,
+primary buttons and at-a-glance numbers are 600. See `docs/brand.md` Type. Service
+worker cache bumped to `tiga-v3-1`.
+
 ## Hosting
 
 Needs HTTPS (service worker, Web Bluetooth, Web Serial). A copy is published at
